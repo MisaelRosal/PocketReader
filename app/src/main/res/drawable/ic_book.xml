@@ -1,0 +1,19 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="?attr/colorControlNormal">
+    <!-- Libro cerrado (contorno + lomo) para el Speed Dial -->
+    <path
+        android:pathData="M6,4.5 H17 a2,2 0 0 1 2,2 V15.5 a2,2 0 0 1 -2,2 H6 Z"
+        android:strokeColor="@android:color/white"
+        android:strokeWidth="1.7"
+        android:strokeLineJoin="round"
+        android:fillColor="@android:color/transparent" />
+    <path
+        android:pathData="M8.7,4.5 V17.5"
+        android:strokeColor="@android:color/white"
+        android:strokeWidth="1.7"
+        android:fillColor="@android:color/transparent" />
+</vector>

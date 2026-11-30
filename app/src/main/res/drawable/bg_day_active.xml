@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fondo del día activo: rectángulo redondeado con borde amarillo de marca. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <corners android:radius="8dp" />
+    <stroke android:width="2dp" android:color="@color/m3_accent" /> <!-- Día activo: amarillo de marca -->
+    <solid android:color="?attr/colorPrimaryContainer" />
+</shape>

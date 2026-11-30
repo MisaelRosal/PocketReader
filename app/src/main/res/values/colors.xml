@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colores de la marca PocketReader: "Tinta Cómic" (constantes en claro y oscuro). -->
+    <color name="pocketreader_yellow">#F2CB05</color>
+    <color name="pocketreader_ink">#1A1A2E</color>
+
+    <!-- ===== Esquema Material 3 — Tinta Cómic (modo claro) ===== -->
+    <color name="m3_primary">#F2CB05</color>
+    <color name="m3_on_primary">#1A1A2E</color>
+    <color name="m3_primary_container">#FFF0A3</color>
+    <color name="m3_on_primary_container">#1A1A2E</color>
+
+    <!-- Amarillo oscuro para texto e iconos sobre superficies claras (el #F2CB05 no es legible ahí). -->
+    <color name="m3_accent">#9C8100</color>
+
+    <color name="m3_secondary">#5C5570</color>
+    <color name="m3_on_secondary">#FFFFFF</color>
+    <color name="m3_secondary_container">#E1DFF2</color>
+    <color name="m3_on_secondary_container">#1A1A2E</color>
+
+    <!-- Rojo de cómic: acento terciario (tintas de viñeta) -->
+    <color name="m3_tertiary">#C62828</color>
+    <color name="m3_on_tertiary">#FFFFFF</color>
+    <color name="m3_tertiary_container">#FFDAD5</color>
+    <color name="m3_on_tertiary_container">#410000</color>
+
+    <!-- Papel de historieta -->
+    <color name="m3_background">#FFF9F5</color>
+    <color name="m3_on_background">#1A1A2E</color>
+    <color name="m3_surface">#FFF9F5</color>
+    <color name="m3_on_surface">#1A1A2E</color>
+    <color name="m3_surface_variant">#F0E7E1</color>
+    <color name="m3_on_surface_variant">#514A55</color>
+    <color name="m3_outline">#847D87</color>
+    <color name="m3_outline_variant">#D7D0D5</color>
+
+    <color name="m3_surface_container_lowest">#FFFFFF</color>
+    <color name="m3_surface_container_low">#FFF1EB</color>
+    <color name="m3_surface_container">#FBEDE7</color>
+    <color name="m3_surface_container_high">#F5E6E0</color>
+    <color name="m3_surface_container_highest">#EFE0D9</color>
+
+    <!-- Estadísticas: colores categóricos de los números de las tarjetas (modo claro). -->
+    <color name="stat_color_total">#1565C0</color>
+    <color name="stat_color_finished">#2E7D32</color>
+    <color name="stat_color_progress">#E65100</color>
+    <color name="stat_color_pages">#AD1457</color>
+    <color name="stat_color_time">#8D6E00</color>
+    <color name="stat_color_streak">#B71C1C</color>
+
+    <!-- Etiquetas de las tarjetas de estadísticas -->
+    <color name="stat_label">#CC000000</color>
+
+    <!-- Fondo tintado de las tarjetas de estadísticas (10 % del primario) -->
+    <color name="stat_card_tint">#1AF2CB05</color>
+
+    <!-- ===== Speed Dial del FAB (+ → ×): mini-botones y velo de fondo ===== -->
+    <color name="speed_dial_mini">#3A3A46</color>
+    <color name="speed_dial_scrim">#99000000</color>
+</resources>

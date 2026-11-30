@@ -1,0 +1,69 @@
+<resources>
+    <string name="app_name">PocketReader</string>
+    <string name="add_bookmark">Añadir marcador</string>
+    <string name="view_bookmarks">Ver marcadores</string>
+    <string name="reading_settings">Ajustes de lectura</string>
+    <string name="no_comenzados">No Comenzados</string>
+    <string name="terminados">Terminados</string>
+    <string name="reading_direction">Dirección de lectura</string>
+    <string name="comic_lr">Cómic\n(L-R)</string>
+    <string name="manga_rl">Manga\n(R-L)</string>
+    <string name="webtoon_down">Webtoon\n(&#8595;)</string>
+    <string name="blue_light_filter">Filtro de Luz Azul</string>
+    <string name="keep_screen_on">Mantener pantalla encendida</string>
+    <string name="turn_page_volume">Pasar página con teclas de volumen</string>
+    <string name="stretch_page">Estirar página a pantalla completa</string>
+    <string name="bookmark_added">Marcador añadido en la página %d</string>
+    <string name="no_bookmarks">No hay marcadores</string>
+    <string name="total_time">%dm</string>
+    <string name="bookmark_page">Página %d</string>
+    <string name="error_news">No se pudieron cargar las noticias. Comprueba tu conexión.</string>
+    <string name="news_image_desc">Imagen de la noticia</string>
+    <string name="statistics_title">Estadísticas de lectura</string>
+    <string name="library_title">Mis Libros</string>
+
+    <!-- ===== Vista de Ajustes ===== -->
+    <string name="settings_title">Ajustes</string>
+
+    <!-- 1. Lectura -->
+    <string name="settings_section_reading">Lectura</string>
+    <string name="settings_reading_title">Configuración de lectura</string>
+    <string name="settings_reading_subtitle">Pantalla encendida, dirección de lectura y teclas de volumen</string>
+
+    <!-- 2. Apariencia y Confort -->
+    <string name="settings_section_appearance">Apariencia y Confort</string>
+    <string name="dark_mode">Modo Oscuro</string>
+    <string name="dark_mode_subtitle">Tema oscuro persistente. Si no lo cambias, sigue al sistema</string>
+    <string name="blue_light_description">Capa cálida superpuesta en el lector para descansar la vista</string>
+    <string name="blue_light_enable">Activar filtro</string>
+    <string name="blue_light_intensity">Intensidad</string>
+    <string name="blue_light_disabled">Desactivado</string>
+    <string name="blue_light_enabled">Activado · %1$d%% de opacidad</string>
+
+    <!-- 3. Biblioteca Local (Archivos) -->
+    <string name="settings_section_library">Biblioteca Local (Archivos)</string>
+    <string name="remember_last_file">Recordar último archivo abierto</string>
+    <string name="remember_last_file_subtitle">Al iniciar, abrir directamente el último libro leído</string>
+    <string name="synced_folders">Carpetas sincronizadas</string>
+    <string name="synced_folders_none">Ninguna carpeta sincronizada</string>
+    <string name="synced_folders_count">%1$d carpeta(s) sincronizada(s)</string>
+    <string name="add_folder">Agregar carpeta</string>
+    <string name="rescan_folders">Escanear de nuevo</string>
+    <string name="remove_folders">Quitar carpetas sincronizadas</string>
+    <string name="folder_scan_result">Se añadieron %1$d cómics de tus carpetas</string>
+    <string name="folder_scan_none">No se encontraron cómics nuevos</string>
+    <string name="folder_scan_backfilled">Portadas preparadas para %1$d cómic(s)</string>
+    <string name="folder_scan_renamed">Se actualizaron %1$d cómic(s) renombrados</string>
+    <string name="folder_scan_error">No se pudieron sincronizar las carpetas. Inténtalo de nuevo.</string>
+    <string name="folder_scan_start">Escaneando tus carpetas…</string>
+    <string name="folder_scan_progress">Preparando portadas… %1$d de %2$d</string>
+    <string name="sync_no_folders">No hay carpetas sincronizadas. Agrega una con el botón "+" o desde Ajustes.</string>
+    <string name="loading_comic">Procesando cómic…\nEsto puede tardar un poco</string>
+    <string name="comic_already_in_library">Este cómic ya está en tu biblioteca. Abriendo…</string>
+    <string name="folder_permission_error">No se pudo conservar el permiso de la carpeta</string>
+    <string name="media_permission_denied">Permiso denegado: es necesario para importar cómics y carpetas</string>
+    <string name="permission_required_title">Permiso requerido</string>
+    <string name="permission_blocked_message">El permiso está bloqueado para esta app. Actívalo en Ajustes para poder importar cómics y carpetas.</string>
+    <string name="permission_open_settings">Abrir ajustes</string>
+    <string name="folders_removed">Carpetas sincronizadas quitadas</string>
+</resources>

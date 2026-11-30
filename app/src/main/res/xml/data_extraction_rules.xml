@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Reglas de extracción de datos (Android 12+). -->
+<data-extraction-rules>
+    <cloud-backup>
+        <!-- TODO: Usar <include>/<exclude> para controlar qué se respalda. -->
+    </cloud-backup>
+    <!-- <device-transfer> <include .../> <exclude .../> </device-transfer> -->
+</data-extraction-rules>

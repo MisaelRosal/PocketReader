@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pantalla principal con bottom navigation, FAB speed dial y contenedor de fragments. -->
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?android:colorBackground">
+
+    <androidx.fragment.app.FragmentContainerView
+        android:id="@+id/fragmentContainer"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/bottomNavigation" />
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNavigation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="?attr/colorSurface"
+        app:menu="@menu/bottom_nav_menu"
+        app:itemIconTint="@color/bottom_nav_item_tint"
+        app:itemTextColor="@color/bottom_nav_item_tint"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+    <View
+        android:id="@+id/viewSpeedDialScrim"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@color/speed_dial_scrim"
+        android:alpha="0"
+        android:clickable="false"
+        android:focusable="true"
+        android:importantForAccessibility="no"
+        android:elevation="2dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Etiqueta de la sub-acción "Agregar cómic" (texto blanco sin fondo) -->
+    <TextView
+        android:id="@+id/tvSpeedDialLabelAdd"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Agregar cómic"
+        android:textColor="@android:color/white"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:layout_marginEnd="10dp"
+        android:alpha="0"
+        android:importantForAccessibility="no"
+        android:elevation="3dp"
+        app:layout_constraintEnd_toStartOf="@id/fabSpeedDialAdd"
+        app:layout_constraintTop_toTopOf="@id/fabSpeedDialAdd"
+        app:layout_constraintBottom_toBottomOf="@id/fabSpeedDialAdd" />
+
+    <!-- Sub-FAB 1 (justo encima del principal): agregar un archivo -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fabSpeedDialAdd"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="12dp"
+        android:src="@drawable/ic_book"
+        android:alpha="0"
+        android:clickable="false"
+        android:contentDescription="Agregar cómic"
+        android:importantForAccessibility="no"
+        android:elevation="6dp"
+        app:fabSize="mini"
+        app:backgroundTint="@color/speed_dial_mini"
+        app:tint="@android:color/white"
+        app:shapeAppearanceOverlay="@style/ShapeAppearance.PocketReader.FAB"
+        app:layout_constraintBottom_toTopOf="@id/fabAddComic"
+        app:layout_constraintEnd_toEndOf="@id/fabAddComic" />
+
+    <!-- Etiqueta de la sub-acción "Sincronizar carpeta" -->
+    <TextView
+        android:id="@+id/tvSpeedDialLabelSync"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Sincronizar carpeta"
+        android:textColor="@android:color/white"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:layout_marginEnd="10dp"
+        android:alpha="0"
+        android:importantForAccessibility="no"
+        android:elevation="3dp"
+        app:layout_constraintEnd_toStartOf="@id/fabSpeedDialSync"
+        app:layout_constraintTop_toTopOf="@id/fabSpeedDialSync"
+        app:layout_constraintBottom_toBottomOf="@id/fabSpeedDialSync" />
+
+    <!-- Sub-FAB 2 (el más alto): sincronizar carpetas -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fabSpeedDialSync"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="12dp"
+        android:src="@drawable/ic_folder"
+        android:alpha="0"
+        android:clickable="false"
+        android:contentDescription="Sincronizar carpeta"
+        android:importantForAccessibility="no"
+        android:elevation="6dp"
+        app:fabSize="mini"
+        app:backgroundTint="@color/speed_dial_mini"
+        app:tint="@android:color/white"
+        app:shapeAppearanceOverlay="@style/ShapeAppearance.PocketReader.FAB"
+        app:layout_constraintBottom_toTopOf="@id/fabSpeedDialAdd"
+        app:layout_constraintEnd_toEndOf="@id/fabAddComic" />
+
+    <!-- Botón Flotante (FAB) global en la esquina -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fabAddComic"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="16dp"
+        android:src="@android:drawable/ic_input_add"
+        app:backgroundTint="@color/m3_primary"
+        app:tint="@color/m3_on_primary"
+        app:shapeAppearanceOverlay="@style/ShapeAppearance.PocketReader.FAB"
+        app:layout_constraintBottom_toTopOf="@id/bottomNavigation"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Overlay de Carga -->
+    <FrameLayout
+        android:id="@+id/loadingOverlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#B3000000"
+        android:clickable="true"
+        android:focusable="true"
+        android:visibility="gone"
+        android:elevation="10dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <ProgressBar
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:indeterminateTint="@color/m3_primary"/>
+
+            <TextView
+                android:id="@+id/tvLoadingMessage"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Procesando cómic...\nEsto puede tardar un poco"
+                android:textAlignment="center"
+                android:textColor="@android:color/white"
+                android:textStyle="bold"
+                android:textSize="16sp"/>
+        </LinearLayout>
+    </FrameLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

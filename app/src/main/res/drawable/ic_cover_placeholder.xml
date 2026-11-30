@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Portada genérica: página con esquina doblada en contorno para cómics sin portada. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="40dp"
+    android:height="40dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Página con la esquina superior derecha doblada -->
+    <path
+        android:pathData="M6.5,3.5h6.2l4.8,4.8v12.2h-11z"
+        android:fillColor="#00000000"
+        android:strokeColor="@color/m3_on_surface_variant"
+        android:strokeWidth="1.4"
+        android:strokeLineJoin="round" />
+
+    <!-- Líneas de la doblez -->
+    <path
+        android:pathData="M12.7,3.5v4.8h4.8"
+        android:fillColor="#00000000"
+        android:strokeColor="@color/m3_on_surface_variant"
+        android:strokeWidth="1.4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Líneas de texto -->
+    <path
+        android:pathData="M8.8,12.6h6.4M8.8,15.8h6.4"
+        android:fillColor="#00000000"
+        android:strokeColor="@color/m3_on_surface_variant"
+        android:strokeWidth="1.4"
+        android:strokeLineCap="round" />
+</vector>

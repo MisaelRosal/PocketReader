@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Esquema Material 3 "Tinta Cómic" en modo oscuro (la marca no se sobreescribe). -->
+
+    <color name="m3_primary">#F2CB05</color>
+    <color name="m3_on_primary">#1A1A2E</color>
+    <color name="m3_primary_container">#574600</color>
+    <color name="m3_on_primary_container">#FFE58A</color>
+
+    <!-- Sobre fondo oscuro el amarillo de marca ya es legible como texto -->
+    <color name="m3_accent">#F2CB05</color>
+
+    <color name="m3_secondary">#C5C2DC</color>
+    <color name="m3_on_secondary">#2C2942</color>
+    <color name="m3_secondary_container">#44415E</color>
+    <color name="m3_on_secondary_container">#E1DFF2</color>
+
+    <color name="m3_tertiary">#FFB4AB</color>
+    <color name="m3_on_tertiary">#690005</color>
+    <color name="m3_tertiary_container">#8C1D18</color>
+    <color name="m3_on_tertiary_container">#FFDAD5</color>
+
+    <color name="m3_background">#12121E</color>
+    <color name="m3_on_background">#E8E4EC</color>
+    <color name="m3_surface">#12121E</color>
+    <color name="m3_on_surface">#E8E4EC</color>
+    <color name="m3_surface_variant">#2A2633</color>
+    <color name="m3_on_surface_variant">#CFC9D1</color>
+    <color name="m3_outline">#97919B</color>
+    <color name="m3_outline_variant">#4C4652</color>
+
+    <color name="m3_surface_container_lowest">#0C0C15</color>
+    <color name="m3_surface_container_low">#191826</color>
+    <color name="m3_surface_container">#1F1E2C</color>
+    <color name="m3_surface_container_high">#2A2938</color>
+    <color name="m3_surface_container_highest">#353444</color>
+
+    <!-- Estadísticas: números de las tarjetas (modo oscuro). -->
+    <color name="stat_color_total">#64B5F6</color>
+    <color name="stat_color_finished">#66BB6A</color>
+    <color name="stat_color_progress">#FFB74D</color>
+    <color name="stat_color_pages">#F48FB1</color>
+    <color name="stat_color_time">#FFEB3B</color>
+    <color name="stat_color_streak">#E57373</color>
+
+    <!-- Etiquetas de las tarjetas de estadísticas -->
+    <color name="stat_label">#80FFFFFF</color>
+
+    <!-- Fondo tintado de las tarjetas de estadísticas (10 % del primario) -->
+    <color name="stat_card_tint">#1AF2CB05</color>
+</resources>
