@@ -18,3 +18,5 @@ temp_aar/
 app/release/
 *.apk
 *.aab
+/docs/
+/INFORME_DEFENSA.md
